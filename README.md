@@ -40,8 +40,9 @@ Train Number
 
 Class Type (Sleeper / AC)
 
-Screenshot https://chatgpt.com/backend-api/estuary/content?id=file-HAfDub7vM3aWue6e2Y8mpZ&ts=487453&p=fs&cid=1&sig=a0c8839a4ea90d58f7a10fb668700a7f48882cc3bffeca7e0843ceace115f993
-
 Date of Journey (DD-MM-YYYY)
 
 Source and Destination stations
+
+Screenshot <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ecb88551-06c2-4f42-b8cb-e4594a6fabfb" />
+
